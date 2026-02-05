@@ -1,0 +1,7 @@
+---
+title: "Interacting with RMarkdown"
+author: "Felix Onyango"
+date: "2026-02-05"
+output: html_document
+---
+## This is a markdown file
